@@ -1,0 +1,31 @@
+# Python cache
+pycache/
+*.pyc
+*.pyo
+*.pyd
+
+# Conda / virtual environment
+env/
+.venv/
+venv/
+environment.yml
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# VS Code settings
+.vscode/
+
+# Uploaded and output files
+media/
+output/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Ignore sensitive files
+.env
